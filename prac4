@@ -1,0 +1,17 @@
+4 — Docker Images & Containers
+
+docker search nginx
+docker pull nginx
+docker images
+
+docker run -it nginx /bin/bash
+docker run -it alpine /bin/sh
+
+docker ps
+docker ps -a
+
+docker stop <container_id>
+docker start <container_id>
+
+docker rm <container_id>
+docker rmi nginx

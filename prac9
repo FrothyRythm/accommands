@@ -1,0 +1,44 @@
+9 — Docker Swarm (FINAL FIXED FLOW)
+
+#Vagrant (multi-node setup)
+
+mkdir swarm-lab
+cd swarm-lab
+
+vagrant up manager
+vagrant up worker1
+vagrant up worker2
+
+vagrant status
+
+
+#Swarm Setup
+
+vagrant ssh manager
+sudo docker swarm init --advertise-addr 192.168.56.10
+
+sudo docker swarm join-token worker
+
+vagrant ssh worker1
+sudo docker swarm join --token <REAL_TOKEN> 192.168.56.10:2377
+
+vagrant ssh worker2
+sudo docker swarm join --token <REAL_TOKEN> 192.168.56.10:2377
+
+#Verify
+
+vagrant ssh manager
+sudo docker node ls
+
+#Deploy service
+
+sudo docker service create --replicas 3 --name web nginx
+
+#Manage service
+
+sudo docker service ls
+sudo docker service ps web
+
+sudo docker service scale web=5
+
+sudo docker service rm web

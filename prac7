@@ -1,0 +1,11 @@
+7 — Docker Hub (DTR)
+
+docker pull centos:7
+
+docker image tag centos:7 <username>/mycentos:v1.1
+
+docker login
+
+docker push <username>/mycentos:v1.1
+
+docker logout

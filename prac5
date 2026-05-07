@@ -1,0 +1,4 @@
+5 — Dockerfile
+
+docker build -t myimage .
+docker run myimage

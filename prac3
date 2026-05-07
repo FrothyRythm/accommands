@@ -1,0 +1,5 @@
+3 — Docker Verification
+
+docker --version
+docker info
+docker run hello-world

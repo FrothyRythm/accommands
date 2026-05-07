@@ -1,0 +1,12 @@
+8 — Docker Compose
+
+mkdir nginx-compose
+cd nginx-compose
+
+docker compose version
+
+docker compose up -d
+
+docker compose ps
+
+docker compose down

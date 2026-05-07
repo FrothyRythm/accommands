@@ -1,0 +1,9 @@
+10 — Kubernetes (Minikube)
+
+minikube version
+
+minikube start --driver=docker
+
+kubectl cluster-info
+
+kubectl get nodes
